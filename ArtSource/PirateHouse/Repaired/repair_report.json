@@ -1,0 +1,56 @@
+{
+  "PirateChief": {
+    "raw": {
+      "faces": 6201,
+      "boundary": 334,
+      "interior": 3
+    },
+    "filled": {
+      "faces": 6374,
+      "boundary": 131,
+      "interior": 3
+    },
+    "final": {
+      "faces": 6374,
+      "boundary": 131,
+      "interior": 3
+    },
+    "rim_verts": 133
+  },
+  "PirateCloak": {
+    "raw": {
+      "faces": 6225,
+      "boundary": 91,
+      "interior": 11
+    },
+    "filled": {
+      "faces": 6298,
+      "boundary": 2,
+      "interior": 11
+    },
+    "final": {
+      "faces": 6298,
+      "boundary": 2,
+      "interior": 11
+    },
+    "rim_verts": 3
+  },
+  "PirateDwarf": {
+    "raw": {
+      "faces": 6541,
+      "boundary": 117,
+      "interior": 1
+    },
+    "filled": {
+      "faces": 6638,
+      "boundary": 0,
+      "interior": 2
+    },
+    "final": {
+      "faces": 6638,
+      "boundary": 0,
+      "interior": 2
+    },
+    "rim_verts": 0
+  }
+}

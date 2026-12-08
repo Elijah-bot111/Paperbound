@@ -1,0 +1,85 @@
+{
+ "body_name": "PirateChief_body",
+ "mat_name": "M_PirateChief",
+ "tex_size": 1024,
+ "tex_out": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/T_PirateChief.png",
+ "out_blend": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateChief_painted.blend",
+ "shots": {
+  "front": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_tex_front.png",
+  "back": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_tex_back.png",
+  "quarter": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_tex_quarter.png"
+ },
+ "fallback": "#7c3328",
+ "island_colors": {
+  "1": "#3a2c22",
+  "2": "#6e4b2c",
+  "3": "#c9a24a",
+  "4": "#ece6d4",
+  "5": "#a8604e",
+  "6": "#ece6d4",
+  "7": "#f2f2f2",
+  "8": "#3b2a1e",
+  "9": "#9c2b2b",
+  "10": "#9c2b2b",
+  "11": "#3a2c22",
+  "12": "#7b6a52",
+  "13": "#50505a",
+  "14": "#16161a",
+  "15": "#f2f2f2",
+  "16": "#3b2a1e",
+  "17": "#6e4b2c",
+  "18": "#16161a"
+ },
+ "rules": [
+  {
+   "name": "hands",
+   "color": "#d49a72",
+   "if": {
+    "cat": "hand",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "head",
+   "color": "#d49a72",
+   "if": {
+    "cat": "head",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "sleeves",
+   "color": "#d8cfb8",
+   "if": {
+    "cat": "arm",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "legs",
+   "color": "#3f4658",
+   "if": {
+    "cat": "leg",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "belt",
+   "color": "#5b3b22",
+   "if": {
+    "cat": "torso",
+    "min": 0.3,
+    "zmin": 0.36,
+    "zmax": 0.42
+   }
+  },
+  {
+   "name": "vest",
+   "color": "#7c3328",
+   "if": {
+    "cat": "torso",
+    "min": 0.3
+   }
+  }
+ ]
+}

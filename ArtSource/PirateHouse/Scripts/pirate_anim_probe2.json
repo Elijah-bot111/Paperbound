@@ -1,0 +1,23 @@
+{
+  "blends": {
+    "PirateChief": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\PirateChief_final.blend",
+    "PirateCloak": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\PirateCloak_final.blend",
+    "PirateDwarf": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\PirateDwarf_final.blend"
+  },
+  "bodies": {
+    "PirateChief": "PirateChief_body",
+    "PirateCloak": "PirateCloak_body",
+    "PirateDwarf": "PirateDwarf_body"
+  },
+  "arms": {
+    "PirateChief": "SK_PirateChief",
+    "PirateCloak": "SK_PirateCloak",
+    "PirateDwarf": "SK_PirateDwarf"
+  },
+  "fbx": {
+    "PirateChief": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\SK_PirateChief.fbx",
+    "PirateCloak": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\SK_PirateCloak.fbx",
+    "PirateDwarf": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\SK_PirateDwarf.fbx"
+  },
+  "out_json": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Work\\pirate_anim_review\\probe_bones2.json"
+}

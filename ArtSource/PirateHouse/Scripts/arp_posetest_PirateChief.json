@@ -1,0 +1,35 @@
+{
+ "armature_name": "SK_PirateChief",
+ "body_name": "PirateChief_body",
+ "log": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Work/arp_posetest_PirateChief.log",
+ "out_front": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_bend_front.png",
+ "out_quarter": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_bend_quarter.png",
+ "out_side": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_bend_side.png",
+ "bend": {
+  "forearm_stretch.l": [
+   80,
+   0,
+   0
+  ],
+  "leg_stretch.l": [
+   80,
+   0,
+   0
+  ],
+  "thigh_stretch.l": [
+   50,
+   0,
+   0
+  ],
+  "arm_stretch.l": [
+   0,
+   0,
+   40
+  ],
+  "head.x": [
+   25,
+   0,
+   0
+  ]
+ }
+}

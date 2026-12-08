@@ -1,0 +1,12 @@
+{
+ "out_dir": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\House",
+ "review_dir": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Review\\house",
+ "flip_y": true,
+ "seed": 11,
+ "preview_only": false,
+ "tex_exterior": 4096,
+ "tex_interior": 4096,
+ "tex_door": 1024,
+ "tex_props": 2048,
+ "tex_yard": 2048
+}

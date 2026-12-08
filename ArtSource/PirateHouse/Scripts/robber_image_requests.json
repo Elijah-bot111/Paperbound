@@ -1,0 +1,24 @@
+{
+  "requests": [
+    {
+      "prompt": "Storybook gouache concept illustration, wide establishing shot of a forest clearing at night. In the middle of the clearing stands a small timber-and-stone cottage with a mossy shingled roof and a crooked chimney trailing smoke. One large square window with a thick wooden sill glows warm orange from inside; through it you can see a wooden table with plates and mugs, and a hanging pot over a hearth. A plank door with iron hinges sits beside the window. In front of the cottage is a small dirt yard with a heap of straw and a chopping block. Tall dark pine and oak trunks close in around the clearing, with a pale moon and a few stars in a deep indigo-violet sky. In the yard, four animals are stacked in a pyramid against the wall under the window: a grey donkey standing with its front hooves resting on the window sill, a brown hound standing on the donkey's back, an orange cat standing on the hound's back, and a rooster perched on top of the cat's head, all of them singing toward the window. Warm window light spills across the grass and the animals while the rest of the scene stays in cool blue moonlight. Soft painterly brushwork, muted warm palette, hand-painted children's picture-book style.",
+      "aspect_ratio": "16:9",
+      "output_file": "scene_robber_house"
+    },
+    {
+      "prompt": "Full-body character reference for 3D modeling, single character, front view. A storybook robber chief: a big burly man with a thick bushy brown beard, heavy brows and a wide grin, wearing a soft floppy felt cap, a patched leather vest over a cream linen tunic with rolled sleeves, a wide studded belt with a sheathed dagger and a bulging pouch, baggy dark green trousers and worn leather boots. Chunky rounded proportions like a hand-painted wooden toy, matte painted clay surface, soft hand-painted textures with visible brush strokes, not photorealistic. He stands upright in a relaxed A-pose, arms slightly away from his sides, feet shoulder-width apart, facing the camera straight on. Plain seamless white studio background, soft even front lighting, no cast shadow, nothing on the ground, no text, no watermark. The whole figure from the top of his head to the soles of his boots is visible and centered in the frame.",
+      "aspect_ratio": "3:4",
+      "output_file": "tripo_robber_chief"
+    },
+    {
+      "prompt": "Full-body character reference for 3D modeling, single character, front view. A storybook robber scout: a tall thin man with a narrow face and a sly look, wearing a deep hooded dark blue-grey cloak with the hood up, a red cloth mask tied over his nose and mouth, a patched grey tunic, a rope belt with a small leather satchel, wrapped leggings and soft boots. Chunky rounded proportions like a hand-painted wooden toy, matte painted clay surface, soft hand-painted textures with visible brush strokes, not photorealistic. He stands upright in a relaxed A-pose, arms slightly away from his sides, feet shoulder-width apart, facing the camera straight on. Plain seamless white studio background, soft even front lighting, no cast shadow, nothing on the ground, no text, no watermark. The whole figure from the top of his head to the soles of his boots is visible and centered in the frame.",
+      "aspect_ratio": "3:4",
+      "output_file": "tripo_robber_scout"
+    },
+    {
+      "prompt": "Full-body character reference for 3D modeling, single character, front view. A storybook robber grunt: a short round man with a red bandana tied over his head, a black eye patch over one eye, a stubbly chin and a gap-toothed grin, wearing a brown sleeveless jerkin over a striped shirt, a wide cloth sash at the waist, patched ochre trousers and clumsy boots. Chunky rounded proportions like a hand-painted wooden toy, matte painted clay surface, soft hand-painted textures with visible brush strokes, not photorealistic. He stands upright in a relaxed A-pose, arms slightly away from his sides, feet shoulder-width apart, facing the camera straight on. Plain seamless white studio background, soft even front lighting, no cast shadow, nothing on the ground, no text, no watermark. The whole figure from the top of his head to the soles of his boots is visible and centered in the frame.",
+      "aspect_ratio": "3:4",
+      "output_file": "tripo_robber_grunt"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "requests": [
+    {
+      "output_file": "M_Title",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Gentle storybook title theme. Solo felt piano with soft music box and warm strings, slow 72 bpm, tender and nostalgic, like opening a grandmother's old unfinished book on a rainy afternoon. Instrumental only, no vocals, no drums."
+    },
+    {
+      "output_file": "M_Attic",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Quiet attic ambience. Sparse felt piano and a faint music box over the calm after rain, 60 bpm, intimate, warm, nostalgic, lots of space between notes. Instrumental only, no vocals, no drums."
+    },
+    {
+      "output_file": "M_Mill",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Warm folk lullaby for an evening at a windmill. Plucked nylon guitar, soft accordion, light hand percussion and upright bass, walking pace 88 bpm, cozy, friendly, playful. Instrumental only, no vocals."
+    },
+    {
+      "output_file": "M_Ending",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Bittersweet ending theme. Slow piano with gentle strings and a music box, 66 bpm, heartfelt and resolved, like closing a storybook and putting it back on the desk. Instrumental only, no vocals, no drums."
+    }
+  ]
+}

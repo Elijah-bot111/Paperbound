@@ -1,0 +1,234 @@
+{
+ "objects": [
+  {
+   "name": "SM_PH_Door",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot_z_deg": 0.0,
+   "min": [
+    -0.085,
+    -0.95,
+    0.0
+   ],
+   "max": [
+    0.085,
+    0.035,
+    2.85
+   ]
+  },
+  {
+   "name": "SM_PH_Exterior",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot_z_deg": 0.0,
+   "min": [
+    -3.0961,
+    -5.017,
+    0.0
+   ],
+   "max": [
+    10.27,
+    5.017,
+    8.08
+   ]
+  },
+  {
+   "name": "SM_PH_Ground",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot_z_deg": 0.0,
+   "min": [
+    -65.5,
+    -70.0,
+    0.0
+   ],
+   "max": [
+    74.5,
+    70.0,
+    0.0
+   ]
+  },
+  {
+   "name": "SM_PH_Interior",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot_z_deg": 0.0,
+   "min": [
+    -0.15,
+    -4.15,
+    0.45
+   ],
+   "max": [
+    9.15,
+    4.15,
+    4.6
+   ]
+  },
+  {
+   "name": "SM_PH_Props",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot_z_deg": 0.0,
+   "min": [
+    -3.21,
+    -3.97,
+    0.0
+   ],
+   "max": [
+    8.8755,
+    3.98,
+    2.84
+   ]
+  },
+  {
+   "name": "SM_PH_Yard",
+   "loc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot_z_deg": 0.0,
+   "min": [
+    -10.5,
+    -15.0,
+    0.02
+   ],
+   "max": [
+    19.5,
+    15.0,
+    0.02
+   ]
+  }
+ ],
+ "lights": [],
+ "door_mesh_local": {
+  "min": [
+   -0.085,
+   -0.95,
+   0.0
+  ],
+  "max": [
+   0.085,
+   0.035,
+   2.85
+  ]
+ },
+ "door_extends_blender_y": "-Y",
+ "left_leaf": {
+  "ue_hinge_y": -0.95,
+  "base_rot_deg": 0,
+  "open_delta_deg": 90,
+  "tip_open": [
+   0.8,
+   0.95,
+   0.45
+  ]
+ },
+ "right_leaf": {
+  "ue_hinge_y": 0.95,
+  "base_rot_deg": 180,
+  "open_delta_deg": -90,
+  "tip_open": [
+   0.8,
+   -0.95,
+   0.45
+  ]
+ },
+ "rays": [
+  {
+   "y": 0,
+   "z": 150,
+   "with_leaves": {
+    "hit": null
+   },
+   "without_leaves": {
+    "hit": null
+   }
+  },
+  {
+   "y": 0,
+   "z": 250,
+   "with_leaves": {
+    "hit": null
+   },
+   "without_leaves": {
+    "hit": null
+   }
+  },
+  {
+   "y": 0,
+   "z": 320,
+   "with_leaves": {
+    "hit": null
+   },
+   "without_leaves": {
+    "hit": null
+   }
+  },
+  {
+   "y": 60,
+   "z": 200,
+   "with_leaves": {
+    "hit": null
+   },
+   "without_leaves": {
+    "hit": null
+   }
+  },
+  {
+   "y": 90,
+   "z": 250,
+   "with_leaves": {
+    "hit": null
+   },
+   "without_leaves": {
+    "hit": null
+   }
+  },
+  {
+   "y": 110,
+   "z": 250,
+   "with_leaves": {
+    "hit": null
+   },
+   "without_leaves": {
+    "hit": null
+   }
+  },
+  {
+   "y": 0,
+   "z": 400,
+   "with_leaves": {
+    "hit": null
+   },
+   "without_leaves": {
+    "hit": null
+   }
+  },
+  {
+   "y": -90,
+   "z": 250,
+   "with_leaves": {
+    "hit": null
+   },
+   "without_leaves": {
+    "hit": null
+   }
+  }
+ ]
+}

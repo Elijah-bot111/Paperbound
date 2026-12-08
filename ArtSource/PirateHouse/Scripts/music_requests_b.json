@@ -1,0 +1,34 @@
+{
+  "requests": [
+    {
+      "output_file": "M_TitleB",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Instrumental piece, no vocals, no voice. Warm storybook title music: solo felt piano and music box with soft strings, slow 72 bpm, tender, nostalgic, gentle, hopeful, like opening grandmother's old book. No singing, no humming, no choir."
+    },
+    {
+      "output_file": "M_AtticB",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Instrumental piece, no vocals, no voice. Quiet attic after rain: sparse felt piano, soft music box, distant warm strings, 60 bpm, intimate, calm, nostalgic, lots of space between notes. No singing, no humming, no choir."
+    },
+    {
+      "output_file": "M_MillB",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Instrumental piece, no vocals, no voice. Cozy folk instrumental at a windmill at dusk: plucked nylon guitar, soft accordion, upright bass, light hand percussion, 88 bpm, friendly, playful, warm. No singing, no humming, no choir."
+    },
+    {
+      "output_file": "M_EndingB",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Instrumental piece, no vocals, no voice. Bittersweet ending music: slow piano with gentle strings and music box, 66 bpm, heartfelt, resolved, warm, like closing a storybook. No singing, no humming, no choir."
+    },
+    {
+      "output_file": "M_TitleC",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Instrumental piece, no vocals, no voice. Gentle music box and piano duet with soft strings, slow 70 bpm, warm, tender, storybook, hopeful. No singing, no humming, no choir."
+    }
+  ]
+}

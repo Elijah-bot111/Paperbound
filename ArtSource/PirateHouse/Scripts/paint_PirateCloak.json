@@ -1,0 +1,83 @@
+{
+ "body_name": "PirateCloak_body",
+ "mat_name": "M_PirateCloak",
+ "tex_size": 1024,
+ "tex_out": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/T_PirateCloak.png",
+ "out_blend": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateCloak_painted.blend",
+ "shots": {
+  "front": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateCloak_tex_front.png",
+  "back": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateCloak_tex_back.png",
+  "quarter": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateCloak_tex_quarter.png"
+ },
+ "fallback": "#3b4a3f",
+ "island_colors": {
+  "1": "#b9b19c",
+  "2": "#7a5a34",
+  "3": "#5a3f28"
+ },
+ "rules": [
+  {
+   "name": "hands",
+   "color": "#cfa07c",
+   "if": {
+    "cat": "hand",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "face",
+   "color": "#cfa07c",
+   "if": {
+    "cat": "head",
+    "min": 0.2,
+    "ymax": -0.05,
+    "xabs_max": 0.06,
+    "zmin": 0.83,
+    "zmax": 0.95
+   }
+  },
+  {
+   "name": "hood",
+   "color": "#3b4a3f",
+   "if": {
+    "cat": "head",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "arms",
+   "color": "#3b4a3f",
+   "if": {
+    "cat": "arm",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "boots",
+   "color": "#2f2620",
+   "if": {
+    "zmax": 0.14,
+    "cat_max": [
+     "hand",
+     0.3
+    ]
+   }
+  },
+  {
+   "name": "legs",
+   "color": "#4a4f5c",
+   "if": {
+    "cat": "leg",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "torso",
+   "color": "#3b4a3f",
+   "if": {
+    "cat": "torso",
+    "min": 0.3
+   }
+  }
+ ]
+}

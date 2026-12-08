@@ -1,0 +1,94 @@
+{
+  "requests": [
+    {
+      "text": "如今它老了，主人说：“你走吧。”",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N11"
+    },
+    {
+      "text": "它没有争辩，只是回头看了一眼那辆旧车。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N12"
+    },
+    {
+      "text": "路上，它遇见一只猎犬。主人嫌它老，正要把它淹死。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N13"
+    },
+    {
+      "text": "“跟我走吧，”老驴说，“我们去不来梅当音乐家。”",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N14"
+    },
+    {
+      "text": "走不多远，一只猫在路边叹气：主人嫌它抓不动老鼠了。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N15"
+    },
+    {
+      "text": "“你也来吧。”老驴说。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N16"
+    },
+    {
+      "text": "最后，一只公鸡扑棱棱飞来：明天家里办喜事，主人要拿它做汤。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N17"
+    },
+    {
+      "text": "“我还没唱过呢！”",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N18"
+    },
+    {
+      "text": "四个被丢下的伙伴，决定一起去不来梅，当音乐家。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N19"
+    },
+    {
+      "text": "他们走啊走，天黑的时候，看见了一盏亮着的灯。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N20"
+    }
+  ]
+}

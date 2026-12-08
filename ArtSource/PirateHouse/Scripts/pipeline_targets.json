@@ -1,0 +1,21 @@
+{
+  "out": "D:/Epic/Codex-IndependentGames-20261204/Paperbound/ArtSource/TripoAssets/Robbers",
+  "shots": "C:/Users/13083/.minimax/sessions/mvs_7626004a8c3a4bafb96cf7c50b71a9c2/workspace/hound/insp",
+  "bury": 0.006,
+  "cap": 0.06,
+  "minmove": 0.035,
+  "files": [
+    {
+      "name": "PirateChief",
+      "path": "C:/Users/13083/Downloads/海盗3d模型.fbx"
+    },
+    {
+      "name": "PirateCloak",
+      "path": "C:/Users/13083/Downloads/盗贼披风3d模型.fbx"
+    },
+    {
+      "name": "PirateDwarf",
+      "path": "C:/Users/13083/Downloads/矮人3d模型.fbx"
+    }
+  ]
+}

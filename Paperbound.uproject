@@ -1,0 +1,30 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.7",
+  "Category": "Games",
+  "Description": "书页那头",
+  "Modules": [
+    {
+      "Name": "Paperbound",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Enabled": true,
+      "Name": "ProceduralMeshComponent"
+    },
+    {
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ],
+      "Name": "PythonScriptPlugin"
+    },
+    {
+      "Name": "AndroidFileServer",
+      "Enabled": false
+    }
+  ]
+}

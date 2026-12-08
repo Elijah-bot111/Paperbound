@@ -1,0 +1,9 @@
+{
+ "body_name": "PirateChief_body",
+ "report": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateChief_islands.json",
+ "shots": {
+  "front": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_isl_front.png",
+  "back": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_isl_back.png",
+  "quarter": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_isl_quarter.png"
+ }
+}

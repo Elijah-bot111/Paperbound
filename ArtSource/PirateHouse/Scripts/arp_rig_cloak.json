@@ -1,0 +1,75 @@
+{
+ "blend": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Repaired/PirateCloak_repaired.blend",
+ "mesh_name": "PirateCloak",
+ "armature_name": "SK_PirateCloak",
+ "body_name": "PirateCloak_body",
+ "out_blend": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateCloak_rigged.blend",
+ "out_fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/SK_PirateCloak.fbx",
+ "ref_report": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateCloak_ref.json",
+ "rig_report": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateCloak_rig.json",
+ "status": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateCloak_status.json",
+ "log": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Work/arp_rig_PirateCloak_progress.log",
+ "shot_front": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateCloak_front.png",
+ "shot_quarter": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateCloak_quarter.png",
+ "shot_pose": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateCloak_pose.png",
+ "bind_engine": "HEAT_MAP",
+ "markers": {
+  "neck": [
+   0,
+   0,
+   0.76
+  ],
+  "chin": [
+   0,
+   -0.06,
+   0.84
+  ],
+  "shoulder": [
+   0.17,
+   0,
+   0.68
+  ],
+  "hand": [
+   0.28,
+   0,
+   0.6
+  ],
+  "hand_tip": [
+   0.388,
+   0,
+   0.52
+  ],
+  "root": [
+   0,
+   0,
+   0.42
+  ],
+  "foot": [
+   0.067,
+   0.02,
+   0.1
+  ]
+ },
+ "pose_test": {
+  "c_forearm_fk.l": [
+   70,
+   0,
+   0
+  ],
+  "c_leg_fk.l": [
+   70,
+   0,
+   0
+  ],
+  "c_spine_02.x": [
+   15,
+   0,
+   0
+  ],
+  "c_head.x": [
+   20,
+   0,
+   0
+  ]
+ }
+}

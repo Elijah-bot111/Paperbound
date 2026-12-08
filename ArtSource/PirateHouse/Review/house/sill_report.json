@@ -1,0 +1,100 @@
+{
+ "doorway_clear_from_z_cm": 63,
+ "doorway_center_probes": [
+  {
+   "z_cm": 40,
+   "hit": [
+    "SM_PH_Exterior",
+    -42.0
+   ]
+  },
+  {
+   "z_cm": 45,
+   "hit": [
+    "SM_PH_Exterior",
+    -42.0
+   ]
+  },
+  {
+   "z_cm": 50,
+   "hit": [
+    "SM_PH_Interior",
+    4.0
+   ]
+  },
+  {
+   "z_cm": 55,
+   "hit": [
+    "SM_PH_Interior",
+    4.0
+   ]
+  },
+  {
+   "z_cm": 60,
+   "hit": [
+    "SM_PH_Interior",
+    4.0
+   ]
+  },
+  {
+   "z_cm": 65,
+   "hit": null
+  },
+  {
+   "z_cm": 70,
+   "hit": null
+  },
+  {
+   "z_cm": 80,
+   "hit": null
+  },
+  {
+   "z_cm": 100,
+   "hit": null
+  }
+ ],
+ "front_wall_probe": [
+  {
+   "y_cm": 200,
+   "z_cm": 150,
+   "hit": [
+    "SM_PH_Exterior",
+    -30.0
+   ]
+  },
+  {
+   "y_cm": 200,
+   "z_cm": 250,
+   "hit": [
+    "SM_PH_Exterior",
+    -30.0
+   ]
+  },
+  {
+   "y_cm": -200,
+   "z_cm": 150,
+   "hit": [
+    "SM_PH_Exterior",
+    -30.0
+   ]
+  },
+  {
+   "y_cm": 300,
+   "z_cm": 150,
+   "hit": [
+    "SM_PH_Exterior",
+    -30.0
+   ]
+  },
+  {
+   "y_cm": 450,
+   "z_cm": 150,
+   "hit": null
+  }
+ ],
+ "curtain_y_range_cm": [
+  -192.0,
+  192.0
+ ],
+ "porch_deck_top_z_cm": 45.0
+}

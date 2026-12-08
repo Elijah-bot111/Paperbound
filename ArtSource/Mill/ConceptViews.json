@@ -1,0 +1,27 @@
+{
+ "_comment": "多机位复核清单。eye/at 为世界坐标(cm)，或用 rot=[pitch,yaw,roll]；hero.pos 为 [x,y]，scene: 0 阁楼 / 1 不来梅岛 / 2 鞋匠铺。",
+ "views": [
+  {"name":"C1_Front","eye":[-700,300,200],"rot":[-4,-20,0],"fov":66,"hero":{"pos":[-151,13],"yaw":20},"scene":1},
+  {"name":"C2_Side","eye":[-900,180,190],"rot":[-3,-17,0],"fov":64,"hero":{"pos":[-444,-240],"yaw":15},"scene":1},
+  {"name":"C3_Top","eye":[-2292,589,908],"at":[1490,-292,-68],"fov":40.1,"hero":{"pos":[-124,-82],"yaw":78},"scene":1},
+  {"name":"B01_GateCourt","eye":[-260,-97,320],"at":[-9,214,42],"fov":56,"hero":{"pos":[-124,-82],"yaw":78}},
+  {"name":"B02_GateAlongPath","eye":[-97,12,105],"at":[-9,214,46],"fov":54,"hero":{"pos":[-9,60],"yaw":90}},
+  {"name":"B03_MillFront","eye":[1450,-60,300],"at":[2200,-140,380],"fov":60,"scene":1,"hide_hero":true},
+  {"name":"B04_MillRear","eye":[3050,-156,415],"at":[2320,-156,365],"fov":57},
+  {"name":"B05_BridgeProfile","eye":[1140,-506,170],"at":[610,-514,68],"fov":57},
+  {"name":"B06_BrookStones","eye":[35,-492,65],"at":[126,-390,8],"fov":50},
+  {"name":"B07_LaneStones","eye":[-340,-425,66],"at":[-238,-296,8],"fov":49},
+  {"name":"B08_OakFromPath","eye":[-120,-60,190],"at":[180,-298,330],"fov":58},
+  {"name":"B09_PathUpToMill","eye":[-300,-60,230],"at":[1500,100,300],"fov":60,"hero":{"pos":[-124,-82],"yaw":20}},
+  {"name":"B10_MillDoor","eye":[1750,-377,321],"at":[2140,-134,278],"fov":60},
+  {"name":"B11_HeroClose","eye":[-330,-150,150],"at":[-124,-82,75],"fov":40,"hero":{"pos":[-124,-82],"yaw":78}},
+  {"name":"B12_CatSill","eye":[-150,330,62],"at":[-24.6,425.3,30],"fov":50,"scene":1,"hide_hero":true},
+  {"name":"B13_IslandOverview","eye":[-4960,-5680,4320],"at":[400,30,-75],"fov":61},
+  {"name":"B14_IslandEast","eye":[3100,1140,760],"at":[2220,1360,198],"fov":59},
+  {"name":"A01_AtticFront","scene":0,"eye":[-560,0,160],"rot":[-4,0,0],"fov":74,"hide_hero":true},
+  {"name":"A02_AtticLeft","scene":0,"eye":[-380,170,150],"fov":62,"at":[389,-120,150],"hide_hero":true},
+  {"name":"A03_AtticHigh","scene":0,"eye":[-520,-120,300],"fov":62,"at":[389,0,110],"hide_hero":true},
+  {"name":"S01_ShopFront","scene":2,"eye":[-800,0,236],"rot":[-10,0,0],"fov":58},
+  {"name":"S02_ShopLeft","scene":2,"eye":[-680,-95,212],"rot":[-8,6,0],"fov":58}
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "blends": {
+    "PirateChief": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\PirateChief_final.blend",
+    "PirateCloak": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\PirateCloak_final.blend",
+    "PirateDwarf": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\PirateDwarf_final.blend"
+  },
+  "out_json": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Work\\pirate_anim_review\\probe_bones.json"
+}

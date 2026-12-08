@@ -1,0 +1,9 @@
+{
+    "audio_info":  [
+                       {
+                           "url":  "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-06%2Fb816cdd4-857c-46f3-bfc4-f5c4202fa38a.wav?x-oss-credential=STS.NarPLBtoxxZGDKT391yiBSJUk%2F20261206%2Fcn-shanghai%2Foss%2Faliyun_v4_request\u0026x-oss-date=20261206T003005Z\u0026x-oss-expires=1774\u0026x-oss-security-token=CAIShgN1q6Ft5B2yfSjIr6LHG%2Fb2mbBZz5isRm3l1zlkdeZuvI%2F%2BiTz2IHhMe3JhAOEcsv4ymmlW7%2F4flpx6U4dyQ0nGYdRt8pdHrh2nc4vMvZOo8KcdmoKmQ23WUkGqgpKLPr%2BhHYyBILK2egv%2BmBRKweM5vKsMkwD3X6eSgLtLM%2F41PGDhHxckaf5SIgx90rx4UVLaKfeqNDPzn2PUFzAGkwFgiGR5m8%2Fdq4%2FmnXi4tlDhzfIPrIncO4Wta9IWXK1ySNCoxud7BMGjuWxyk0Ebqfkr0fUdomia4YDAWgFrjk%2FYY7aOwLpGNxRkY6U2IalAocXnmOdw0u6pzNyvlE0cZLAPD36CGtn%2BmZOZAqyoOt8wbqn8IXfKyNyCLNys7g4tMXhBbgoSI4p7IHMoWEZwEGCDIKK3ZpsL9v8kn8NvuYFBMvodpz2AlbLirGiaTwsgnGgyjj4tvTLJJp8rrP0sSKVylyYmna2pCXhbo2vd4t7QV20G02%2B2dGlUqlsz2VmWz6HhtPx3Ae0agAFLsg21THk8WBCS7uFRabz7Z6ALvB85OxUId0cYcESTUV8RlIE3Odq4GwJNJWLj5RHng6anGZxSshXe9%2BUmVB0YGLU28hU2lw%2F4%2FmrpF7d6w1gFEV%2BKHitistXaQDN11V0XCI3iME2t9M%2FPOu%2BhLgrU6WYOzlOdxdoe6pt27FNbxiAA\u0026x-oss-signature=e84004240283210149b7573274bc7f7528c6a165599ce14ea78fdbf379236f96\u0026x-oss-signature-version=OSS4-HMAC-SHA256",
+                           "prompt":  "List every sound source in this recording one by one. Then answer: is there any human voice at all (singing, humming, choir, speaking, vocalise)? If the only sound source is a piano, answer NO.",
+                           "mime_type":  "audio/wav"
+                       }
+                   ]
+}

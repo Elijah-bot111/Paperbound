@@ -1,0 +1,335 @@
+[
+  {
+    "asset": "VO_Opening_01",
+    "speaker": "旁白",
+    "text": "雨刚停。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 1.134
+  },
+  {
+    "asset": "VO_Opening_02",
+    "speaker": "旁白",
+    "text": "桌上摊着祖母那本没有写完的故事书。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 3.277
+  },
+  {
+    "asset": "VO_Opening_03",
+    "speaker": "阿禾",
+    "text": "祖母读故事的时候，总会在奇怪的地方停下来。",
+    "voice_id": "Chinese (Mandarin)_Pure-hearted_Boy",
+    "speed": 1.0,
+    "pitch": 1,
+    "duration": 3.673
+  },
+  {
+    "asset": "VO_Opening_04",
+    "speaker": "阿禾",
+    "text": "“听，这里还有一个人想说话。”她会这样告诉我。",
+    "voice_id": "Chinese (Mandarin)_Pure-hearted_Boy",
+    "speed": 1.0,
+    "pitch": 1,
+    "duration": 3.994
+  },
+  {
+    "asset": "VO_Opening_05",
+    "speaker": "阿禾",
+    "text": "今天，这页还空着。祖母把笔夹在了这里。",
+    "voice_id": "Chinese (Mandarin)_Pure-hearted_Boy",
+    "speed": 1.0,
+    "pitch": 1,
+    "duration": 3.722
+  },
+  {
+    "asset": "VO_Landing_01",
+    "speaker": "旁白",
+    "text": "天要黑了。公鸡从树梢望见林子深处有一点灯火。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 4.788
+  },
+  {
+    "asset": "VO_Landing_02",
+    "speaker": "旁白",
+    "text": "老驴把耳朵侧过来，听见你脚边草叶沙沙作响。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 4.302
+  },
+  {
+    "asset": "VO_ChapterEnd_01",
+    "speaker": "旁白",
+    "text": "最后一个音停下来。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 1.891
+  },
+  {
+    "asset": "VO_ChapterEnd_02",
+    "speaker": "旁白",
+    "text": "猫睁开一只眼，爪子在木板上轻轻打了两拍。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 4.221
+  },
+  {
+    "asset": "VO_ChapterEnd_03",
+    "speaker": "猫",
+    "text": "刚才公鸡收尾的那一声，再来一遍。",
+    "voice_id": "Chinese (Mandarin)_Wise_Women",
+    "speed": 0.97,
+    "pitch": 1,
+    "duration": 3.065
+  },
+  {
+    "asset": "VO_ChapterEnd_04",
+    "speaker": "阿禾",
+    "text": "老驴竖起耳朵。原来猫一直在听。",
+    "voice_id": "Chinese (Mandarin)_Pure-hearted_Boy",
+    "speed": 1.0,
+    "pitch": 1,
+    "duration": 3.29
+  },
+  {
+    "asset": "VO_Ending_01",
+    "speaker": "旁白",
+    "text": "你把书放回窗边。入夜，有人轻轻敲门，问能不能读一页。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 5.949
+  },
+  {
+    "asset": "VO_Ending_01_Away",
+    "speaker": "旁白",
+    "text": "你将书装进包里。明天出门时，你也会为别人的故事停一停。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 5.441
+  },
+  {
+    "asset": "VO_Ending_02",
+    "speaker": "旁白",
+    "text": "书页那头，有人应了。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 2.056
+  },
+  {
+    "asset": "VO_Prologue_01",
+    "speaker": "旁白",
+    "text": "磨坊的门槛中间，有一道比两头更深的凹痕。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 4.021
+  },
+  {
+    "asset": "VO_Prologue_02",
+    "speaker": "老驴",
+    "text": "我头一回驮麦子，磨坊主还得踩着那门槛，才够得着给我解袋。",
+    "voice_id": "Chinese (Mandarin)_Gentleman",
+    "speed": 0.91,
+    "pitch": -2,
+    "duration": 5.772
+  },
+  {
+    "asset": "VO_Prologue_03",
+    "speaker": "老驴",
+    "text": "四十年。后来他一伸手就够着了，我却得把一袋麦子分两趟驮。",
+    "voice_id": "Chinese (Mandarin)_Gentleman",
+    "speed": 0.91,
+    "pitch": -2,
+    "duration": 5.917
+  },
+  {
+    "asset": "VO_Prologue_04",
+    "speaker": "旁白",
+    "text": "那晚，主人在门里算草料钱，又问了一句皮匠明早来不来。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 5.605
+  },
+  {
+    "asset": "VO_Prologue_05",
+    "speaker": "老驴",
+    "text": "我在外头站了一会儿。想等他叫声老伙计。",
+    "voice_id": "Chinese (Mandarin)_Gentleman",
+    "speed": 0.91,
+    "pitch": -2,
+    "duration": 3.759
+  },
+  {
+    "asset": "VO_Prologue_06",
+    "speaker": "老驴",
+    "text": "等来的只有拨算盘的响声。",
+    "voice_id": "Chinese (Mandarin)_Gentleman",
+    "speed": 0.91,
+    "pitch": -2,
+    "duration": 2.683
+  },
+  {
+    "asset": "VO_Prologue_07",
+    "speaker": "旁白",
+    "text": "它松开缰绳，沿着自己闭着眼也认得的路，第一次空着背走了。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 5.501
+  },
+  {
+    "asset": "VO_Prologue_08",
+    "speaker": "猎犬",
+    "text": "嘘。别吹口哨。我一听见，还是会往回跑。",
+    "voice_id": "Chinese (Mandarin)_Sincere_Adult",
+    "speed": 0.96,
+    "pitch": -1,
+    "duration": 3.999
+  },
+  {
+    "asset": "VO_Prologue_09",
+    "speaker": "猎犬",
+    "text": "以前他打猎冻得手发抖，就把手塞在我脖子底下暖。",
+    "voice_id": "Chinese (Mandarin)_Sincere_Adult",
+    "speed": 0.96,
+    "pitch": -1,
+    "duration": 4.426
+  },
+  {
+    "asset": "VO_Prologue_10",
+    "speaker": "猎犬",
+    "text": "昨天他说，天亮领我进林子。连平常装兔子的袋也没拿。",
+    "voice_id": "Chinese (Mandarin)_Sincere_Adult",
+    "speed": 0.96,
+    "pitch": -1,
+    "duration": 4.821
+  },
+  {
+    "asset": "VO_Prologue_11",
+    "speaker": "老驴",
+    "text": "那你跟我走。去不来梅。你那条尾巴敲起车板来，正像一面鼓。",
+    "voice_id": "Chinese (Mandarin)_Gentleman",
+    "speed": 0.91,
+    "pitch": -2,
+    "duration": 5.584
+  },
+  {
+    "asset": "VO_Prologue_12",
+    "speaker": "猫",
+    "text": "你俩小点声。我才从后窗出来，灶灰还没从爪子上舔干净。",
+    "voice_id": "Chinese (Mandarin)_Wise_Women",
+    "speed": 0.97,
+    "pitch": 1,
+    "duration": 6.125
+  },
+  {
+    "asset": "VO_Prologue_13",
+    "speaker": "猫",
+    "text": "从前灶上的鱼归我。如今牙松了，连鱼刺也挑不动。",
+    "voice_id": "Chinese (Mandarin)_Wise_Women",
+    "speed": 0.97,
+    "pitch": 1,
+    "duration": 5.107
+  },
+  {
+    "asset": "VO_Prologue_14",
+    "speaker": "猫",
+    "text": "她灌满一桶水，把装我的旧口袋也拿出来了。我可没等她系绳。",
+    "voice_id": "Chinese (Mandarin)_Wise_Women",
+    "speed": 0.97,
+    "pitch": 1,
+    "duration": 5.621
+  },
+  {
+    "asset": "VO_Prologue_15",
+    "speaker": "猎犬",
+    "text": "你在夜里哼的那支曲，我隔着两家院子都听过。给我们唱一遍？",
+    "voice_id": "Chinese (Mandarin)_Sincere_Adult",
+    "speed": 0.96,
+    "pitch": -1,
+    "duration": 4.983
+  },
+  {
+    "asset": "VO_Prologue_16",
+    "speaker": "公鸡",
+    "text": "喔——！趁还有今晚，我要把明早那一声也先叫了！",
+    "voice_id": "Chinese (Mandarin)_Straightforward_Boy",
+    "speed": 1.04,
+    "pitch": 2,
+    "duration": 4.475
+  },
+  {
+    "asset": "VO_Prologue_17",
+    "speaker": "公鸡",
+    "text": "礼拜天要来客人。她一边给我添谷子，一边量汤锅的口。",
+    "voice_id": "Chinese (Mandarin)_Straightforward_Boy",
+    "speed": 1.04,
+    "pitch": 2,
+    "duration": 4.782
+  },
+  {
+    "asset": "VO_Prologue_18",
+    "speaker": "猫",
+    "text": "下来吧。我们这支乐队，恰好少个觉得自己嗓门最好听的。",
+    "voice_id": "Chinese (Mandarin)_Wise_Women",
+    "speed": 0.97,
+    "pitch": 1,
+    "duration": 5.265
+  },
+  {
+    "asset": "VO_Prologue_19",
+    "speaker": "公鸡",
+    "text": "这话我爱听。到了不来梅，我领头唱！",
+    "voice_id": "Chinese (Mandarin)_Straightforward_Boy",
+    "speed": 1.04,
+    "pitch": 2,
+    "duration": 3.439
+  },
+  {
+    "asset": "VO_Prologue_20",
+    "speaker": "旁白",
+    "text": "猎犬把尾巴往地上一拍，猫接了半句，公鸡抢了拍子。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 4.822
+  },
+  {
+    "asset": "VO_Prologue_21",
+    "speaker": "老驴",
+    "text": "慢点。我的后腿没那么快。再来一次，这回咱们等齐了再开口。",
+    "voice_id": "Chinese (Mandarin)_Gentleman",
+    "speed": 0.91,
+    "pitch": -2,
+    "duration": 5.908
+  },
+  {
+    "asset": "VO_Prologue_22",
+    "speaker": "旁白",
+    "text": "入夜，它们还在城外。树梢那边，有点光一闪，又被枝叶挡住。",
+    "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+    "speed": 0.92,
+    "pitch": 0,
+    "duration": 6.313
+  },
+  {
+    "asset": "VO_Prologue_23",
+    "speaker": "公鸡",
+    "text": "我从高处认得灯。阿禾，跟我们来看看。",
+    "voice_id": "Chinese (Mandarin)_Straightforward_Boy",
+    "speed": 1.04,
+    "pitch": 2,
+    "duration": 3.398
+  }
+]

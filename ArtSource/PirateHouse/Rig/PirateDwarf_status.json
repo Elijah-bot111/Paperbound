@@ -1,0 +1,54 @@
+{
+ "name": "PirateDwarf",
+ "steps": [
+  "props",
+  "markers",
+  "detect",
+  "match",
+  "bind",
+  "export",
+  "save"
+ ],
+ "bones_after_detect": 348,
+ "bones_after_match": 344,
+ "bound_meshes": [
+  "PirateDwarf"
+ ],
+ "weights": {
+  "verts": 5732,
+  "unweighted": 0,
+  "total_below_0.9": 984,
+  "deform_groups": 68
+ },
+ "category_weights": {
+  "hand": 674.1,
+  "arm": 614.9,
+  "foot": 731.0,
+  "leg": 454.5,
+  "torso": 1010.0,
+  "head": 1956.5
+ },
+ "pose": {
+  "c_forearm_fk.l": [
+   70,
+   0,
+   0
+  ],
+  "c_leg_fk.l": [
+   70,
+   0,
+   0
+  ],
+  "c_spine_02.x": [
+   15,
+   0,
+   0
+  ],
+  "c_head.x": [
+   20,
+   0,
+   0
+  ]
+ },
+ "ok": true
+}

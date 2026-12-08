@@ -1,0 +1,34 @@
+{
+  "requests": [
+    {
+      "output_file": "M_Title2",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Tender storybook opening theme. Solo felt piano with a soft music box and a warm cello, very slow 60 bpm, gentle, warm and intimate, like opening grandmother's old unfinished fairy-tale book on a quiet rainy afternoon. Soft dynamics throughout, no percussion, no drums, no vocals, instrumental only."
+    },
+    {
+      "output_file": "M_Attic2",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Quiet attic after the rain. Sparse felt piano and a distant music box over a soft warm pad, very slow 56 bpm, calm, tender, nostalgic, lots of silence between notes. No percussion, no drums, no vocals, instrumental only."
+    },
+    {
+      "output_file": "M_Mill2",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Warm gentle lullaby for a fairy-tale evening at a windmill. Soft fingerpicked nylon guitar with a tender piano and a light warm string pad, slow 72 bpm, cozy, kind, hopeful, very soft dynamics. No percussion, no drums, no accordion, no vocals, instrumental only."
+    },
+    {
+      "output_file": "M_MillB2",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Gentle fairy-tale walking theme. Soft harp and felt piano with a warm clarinet, slow 76 bpm, tender, friendly, a little wistful but hopeful, like four tired animal friends walking home at dusk. Soft dynamics, no percussion, no drums, no vocals, instrumental only."
+    },
+    {
+      "output_file": "M_Ending2",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Warm resolved ending theme. Slow felt piano with gentle strings and a soft music box, 62 bpm, heartfelt, tender and peaceful, like closing a storybook and putting it back on the desk. Soft dynamics, no percussion, no drums, no vocals, instrumental only."
+    }
+  ]
+}

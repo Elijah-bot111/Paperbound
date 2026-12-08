@@ -1,0 +1,75 @@
+{
+ "blend": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Repaired/PirateDwarf_repaired.blend",
+ "mesh_name": "PirateDwarf",
+ "armature_name": "SK_PirateDwarf",
+ "body_name": "PirateDwarf_body",
+ "out_blend": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateDwarf_rigged.blend",
+ "out_fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/SK_PirateDwarf.fbx",
+ "ref_report": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateDwarf_ref.json",
+ "rig_report": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateDwarf_rig.json",
+ "status": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateDwarf_status.json",
+ "log": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Work/arp_rig_PirateDwarf_progress.log",
+ "shot_front": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateDwarf_front.png",
+ "shot_quarter": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateDwarf_quarter.png",
+ "shot_pose": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateDwarf_pose.png",
+ "bind_engine": "HEAT_MAP",
+ "markers": {
+  "neck": [
+   0,
+   0.02,
+   0.66
+  ],
+  "chin": [
+   0,
+   -0.1,
+   0.72
+  ],
+  "shoulder": [
+   0.21,
+   0,
+   0.64
+  ],
+  "hand": [
+   0.382,
+   0,
+   0.46
+  ],
+  "hand_tip": [
+   0.388,
+   0,
+   0.32
+  ],
+  "root": [
+   0,
+   0.02,
+   0.36
+  ],
+  "foot": [
+   0.116,
+   0.03,
+   0.11
+  ]
+ },
+ "pose_test": {
+  "c_forearm_fk.l": [
+   70,
+   0,
+   0
+  ],
+  "c_leg_fk.l": [
+   70,
+   0,
+   0
+  ],
+  "c_spine_02.x": [
+   15,
+   0,
+   0
+  ],
+  "c_head.x": [
+   20,
+   0,
+   0
+  ]
+ }
+}

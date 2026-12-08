@@ -1,0 +1,238 @@
+{
+  "rig": "Blender native deformation test rig",
+  "bones": 19,
+  "case": {
+    "Rest": {
+      "Ahe_Coat": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Neck": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Head": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_CapHair": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Sleeve_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Hand_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Trouser_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Boot_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Sleeve_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Hand_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Trouser_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Boot_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Satchel": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_BookStrap": {
+        "p99": 1.0,
+        "max": 1.0
+      }
+    },
+    "RaiseHand": {
+      "Ahe_Coat": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Neck": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Head": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_CapHair": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Sleeve_L": {
+        "p99": 1.124,
+        "max": 1.163
+      },
+      "Ahe_Hand_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Trouser_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Boot_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Sleeve_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Hand_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Trouser_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Boot_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Satchel": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_BookStrap": {
+        "p99": 1.0,
+        "max": 1.0
+      }
+    },
+    "BendKnee": {
+      "Ahe_Coat": {
+        "p99": 1.883,
+        "max": 3.348
+      },
+      "Ahe_Neck": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Head": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_CapHair": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Sleeve_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Hand_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Trouser_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Boot_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Sleeve_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Hand_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Trouser_R": {
+        "p99": 1.706,
+        "max": 1.758
+      },
+      "Ahe_Boot_R": {
+        "p99": 1.26,
+        "max": 1.315
+      },
+      "Ahe_Satchel": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_BookStrap": {
+        "p99": 1.0,
+        "max": 1.0
+      }
+    },
+    "Turn": {
+      "Ahe_Coat": {
+        "p99": 1.121,
+        "max": 1.229
+      },
+      "Ahe_Neck": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Head": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_CapHair": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Sleeve_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Hand_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Trouser_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Boot_L": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Sleeve_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Hand_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Trouser_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Boot_R": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_Satchel": {
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "Ahe_BookStrap": {
+        "p99": 1.139,
+        "max": 1.165
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "requests": [
+    {
+      "output_file": "M_AtticC",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Solo felt piano instrumental with a soft music box, slow 60 bpm, quiet attic after rain, intimate and calm, sparse notes, warm and nostalgic."
+    },
+    {
+      "output_file": "M_MillC",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Acoustic guitar and accordion instrumental, folk dance at a windmill at dusk, 88 bpm, cozy, friendly, playful, with upright bass and light hand percussion."
+    },
+    {
+      "output_file": "M_EndingC",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Slow piano and strings instrumental, 66 bpm, bittersweet and heartfelt, resolved and warm, closing theme of a storybook."
+    },
+    {
+      "output_file": "M_TitleD",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Solo piano and music box instrumental, slow 72 bpm, gentle storybook title theme, tender and hopeful, warm strings underneath."
+    },
+    {
+      "output_file": "M_MillD",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Plucked nylon guitar and soft clarinet instrumental, gentle walking folk tune, 84 bpm, warm evening at a mill, friendly and playful, upright bass."
+    }
+  ]
+}

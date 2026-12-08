@@ -1,0 +1,94 @@
+{
+  "requests": [
+    {
+      "text": "雨刚停。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N01"
+    },
+    {
+      "text": "桌上摊着祖母那本没有写完的故事书。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N02"
+    },
+    {
+      "text": "几位赶路的乐师，在亮着灯的磨坊前停了脚。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N03"
+    },
+    {
+      "text": "老驴把耳朵侧过来，听见你脚边草叶沙沙作响。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N04"
+    },
+    {
+      "text": "最后一个音停下来。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N05"
+    },
+    {
+      "text": "咔哒一声，有人从里面抽开了院门的闩。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N06"
+    },
+    {
+      "text": "你把书放回窗边。入夜，有人轻轻敲门，问能不能读一页。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N07"
+    },
+    {
+      "text": "你将书装进包里。明天出门时，你也会为别人的故事停一停。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N08"
+    },
+    {
+      "text": "书页那头，有人应了。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N09"
+    },
+    {
+      "text": "从前，有一头老驴。它替主人拉了一辈子车。",
+      "voice_id": "Chinese (Mandarin)_Gentle_Senior",
+      "speed": 0.92,
+      "pitch": 0,
+      "volume": 1,
+      "emotion": "neutral",
+      "output_file": "N10"
+    }
+  ]
+}

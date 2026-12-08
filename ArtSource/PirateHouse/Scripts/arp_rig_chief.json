@@ -1,0 +1,75 @@
+{
+ "blend": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Repaired/PirateChief_repaired.blend",
+ "mesh_name": "PirateChief",
+ "armature_name": "SK_PirateChief",
+ "body_name": "PirateChief_body",
+ "out_blend": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateChief_rigged.blend",
+ "out_fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/SK_PirateChief.fbx",
+ "ref_report": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateChief_ref.json",
+ "rig_report": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateChief_rig.json",
+ "status": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateChief_status.json",
+ "shot_front": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_front.png",
+ "shot_quarter": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_quarter.png",
+ "shot_pose": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateChief_pose.png",
+ "bind_engine": "HEAT_MAP",
+ "markers": {
+  "neck": [
+   0,
+   0,
+   0.7
+  ],
+  "chin": [
+   0,
+   -0.13,
+   0.76
+  ],
+  "shoulder": [
+   0.2,
+   0,
+   0.68
+  ],
+  "hand": [
+   0.31,
+   0,
+   0.43
+  ],
+  "hand_tip": [
+   0.38,
+   0,
+   0.26
+  ],
+  "root": [
+   0,
+   0.02,
+   0.32
+  ],
+  "foot": [
+   0.11,
+   0.02,
+   0.11
+  ]
+ },
+ "pose_test": {
+  "c_forearm_fk.l": [
+   70,
+   0,
+   0
+  ],
+  "c_leg_fk.l": [
+   70,
+   0,
+   0
+  ],
+  "c_spine_02.x": [
+   15,
+   0,
+   0
+  ],
+  "c_head.x": [
+   20,
+   0,
+   0
+  ]
+ },
+ "log": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Work/arp_rig_chief_progress.log"
+}

@@ -1,0 +1,119 @@
+{
+ "body_name": "PirateDwarf_body",
+ "mat_name": "M_PirateDwarf",
+ "tex_size": 1024,
+ "tex_out": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/T_PirateDwarf.png",
+ "out_blend": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Rig/PirateDwarf_painted.blend",
+ "shots": {
+  "front": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateDwarf_tex_front.png",
+  "back": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateDwarf_tex_back.png",
+  "quarter": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse/Review/rig/PirateDwarf_tex_quarter.png"
+ },
+ "fallback": "#6d4a35",
+ "island_colors": {
+  "1": "#c9a24a",
+  "2": "#3a2c22",
+  "3": "#b8bcc4",
+  "4": "#d8d0bf",
+  "5": "#2a2a2a",
+  "6": "#6b4a2f",
+  "7": "#2a2a2a"
+ },
+ "rules": [
+  {
+   "name": "hands",
+   "color": "#d9a47c",
+   "if": {
+    "cat": "hand",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "hat",
+   "color": "#4f6272",
+   "if": {
+    "cat": "head",
+    "min": 0.3,
+    "zmin": 0.905
+   }
+  },
+  {
+   "name": "hair_back",
+   "color": "#d8d0bf",
+   "if": {
+    "cat": "head",
+    "min": 0.3,
+    "zmin": 0.7,
+    "zmax": 0.905,
+    "ymin": 0.03
+   }
+  },
+  {
+   "name": "beard",
+   "color": "#d8d0bf",
+   "if": {
+    "zmin": 0.66,
+    "zmax": 0.815,
+    "ymax": -0.03,
+    "xabs_max": 0.15,
+    "cat_max": [
+     "hand",
+     0.3
+    ]
+   }
+  },
+  {
+   "name": "head",
+   "color": "#d9a47c",
+   "if": {
+    "cat": "head",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "sleeves",
+   "color": "#cfc6ae",
+   "if": {
+    "cat": "arm",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "boots",
+   "color": "#3d2f24",
+   "if": {
+    "zmax": 0.16,
+    "cat_max": [
+     "hand",
+     0.3
+    ]
+   }
+  },
+  {
+   "name": "legs",
+   "color": "#55603f",
+   "if": {
+    "cat": "leg",
+    "min": 0.35
+   }
+  },
+  {
+   "name": "belt",
+   "color": "#5b3b22",
+   "if": {
+    "cat": "torso",
+    "min": 0.3,
+    "zmin": 0.34,
+    "zmax": 0.4
+   }
+  },
+  {
+   "name": "vest",
+   "color": "#6d4a35",
+   "if": {
+    "cat": "torso",
+    "min": 0.3
+   }
+  }
+ ]
+}

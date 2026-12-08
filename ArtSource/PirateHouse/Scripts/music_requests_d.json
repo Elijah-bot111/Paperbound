@@ -1,0 +1,28 @@
+{
+  "requests": [
+    {
+      "output_file": "M_AtticD",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Solo piano and music box instrumental, slow 60 bpm, quiet room after rain, calm, intimate, warm, a few soft strings."
+    },
+    {
+      "output_file": "M_AtticE",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Solo piano instrumental with soft music box, slow 58 bpm, calm and intimate, gentle and warm, nostalgic, storybook."
+    },
+    {
+      "output_file": "M_AtticF",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Music box and felt piano instrumental, slow 62 bpm, gentle, quiet, tender, nostalgic, storybook."
+    },
+    {
+      "output_file": "M_MillE",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Nylon guitar and accordion instrumental, gentle folk melody, 84 bpm, warm evening, friendly, cozy, light hand percussion."
+    }
+  ]
+}

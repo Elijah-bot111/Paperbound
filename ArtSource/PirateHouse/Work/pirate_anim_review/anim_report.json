@@ -1,0 +1,164 @@
+[
+ {
+  "char": "PirateChief",
+  "clip": "Idle",
+  "frames": 60,
+  "seconds": 2.0,
+  "fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\Anim\\PirateChief_Idle.fbx",
+  "bytes": 834316,
+  "zmin": -0.0,
+  "loop_delta_deg": 0.0,
+  "shots": [
+   1,
+   9,
+   16,
+   30,
+   45,
+   60
+  ]
+ },
+ {
+  "char": "PirateChief",
+  "clip": "Run",
+  "frames": 21,
+  "seconds": 0.7,
+  "fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\Anim\\PirateChief_Run.fbx",
+  "bytes": 821164,
+  "zmin": 0.0003,
+  "loop_delta_deg": 0.0,
+  "shots": [
+   1,
+   6,
+   11,
+   16,
+   21
+  ]
+ },
+ {
+  "char": "PirateChief",
+  "clip": "Startle",
+  "frames": 24,
+  "seconds": 0.8,
+  "fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\Anim\\PirateChief_Startle.fbx",
+  "bytes": 821036,
+  "zmin": -0.0001,
+  "loop_delta_deg": 62.50041,
+  "shots": [
+   1,
+   4,
+   8,
+   11,
+   15,
+   19,
+   24
+  ]
+ },
+ {
+  "char": "PirateCloak",
+  "clip": "Idle",
+  "frames": 60,
+  "seconds": 2.0,
+  "fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\Anim\\PirateCloak_Idle.fbx",
+  "bytes": 858652,
+  "zmin": 0.0015,
+  "loop_delta_deg": 0.0,
+  "shots": [
+   1,
+   9,
+   16,
+   30,
+   45,
+   60
+  ]
+ },
+ {
+  "char": "PirateCloak",
+  "clip": "Run",
+  "frames": 21,
+  "seconds": 0.7,
+  "fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\Anim\\PirateCloak_Run.fbx",
+  "bytes": 821500,
+  "zmin": -0.0002,
+  "loop_delta_deg": 0.0,
+  "shots": [
+   1,
+   6,
+   11,
+   16,
+   21
+  ]
+ },
+ {
+  "char": "PirateCloak",
+  "clip": "Startle",
+  "frames": 24,
+  "seconds": 0.8,
+  "fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\Anim\\PirateCloak_Startle.fbx",
+  "bytes": 821244,
+  "zmin": 0.0001,
+  "loop_delta_deg": 117.55934,
+  "shots": [
+   1,
+   4,
+   8,
+   11,
+   15,
+   19,
+   24
+  ]
+ },
+ {
+  "char": "PirateDwarf",
+  "clip": "Idle",
+  "frames": 60,
+  "seconds": 2.0,
+  "fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\Anim\\PirateDwarf_Idle.fbx",
+  "bytes": 841388,
+  "zmin": -0.0004,
+  "loop_delta_deg": 0.0,
+  "shots": [
+   1,
+   9,
+   16,
+   30,
+   45,
+   60
+  ]
+ },
+ {
+  "char": "PirateDwarf",
+  "clip": "Run",
+  "frames": 21,
+  "seconds": 0.7,
+  "fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\Anim\\PirateDwarf_Run.fbx",
+  "bytes": 820572,
+  "zmin": 0.0017,
+  "loop_delta_deg": 0.0,
+  "shots": [
+   1,
+   6,
+   11,
+   16,
+   21
+  ]
+ },
+ {
+  "char": "PirateDwarf",
+  "clip": "Startle",
+  "frames": 24,
+  "seconds": 0.8,
+  "fbx": "D:\\Epic\\Codex-IndependentGames-20261204\\Paperbound\\ArtSource\\PirateHouse\\Rig\\Anim\\PirateDwarf_Startle.fbx",
+  "bytes": 820188,
+  "zmin": -0.0003,
+  "loop_delta_deg": 79.5373,
+  "shots": [
+   1,
+   4,
+   8,
+   11,
+   15,
+   19,
+   24
+  ]
+ }
+]

@@ -1,0 +1,34 @@
+{
+  "requests": [
+    {
+      "output_file": "M_AtticG",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Harpsichord and soft flute chamber instrumental, 68 bpm, old storybook, gentle, curious, warm."
+    },
+    {
+      "output_file": "M_AtticH",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Celesta and pizzicato strings chamber instrumental, slow 66 bpm, storybook, gentle, curious and warm."
+    },
+    {
+      "output_file": "M_AtticI",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Solo piano and music box instrumental, slow 64 bpm, simple storybook theme, gentle and warm, a few soft strings."
+    },
+    {
+      "output_file": "M_AtticJ",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Glockenspiel, celesta and soft strings instrumental, slow 64 bpm, storybook, gentle, warm, hopeful."
+    },
+    {
+      "output_file": "M_AtticK",
+      "format": "wav",
+      "sample_rate": 44100,
+      "prompt": "Plucked nylon guitar and celesta duet instrumental, slow 66 bpm, storybook, gentle, warm, curious."
+    }
+  ]
+}
